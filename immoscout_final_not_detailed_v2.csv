@@ -81,7 +81,6 @@ preis,flaeche,zimmer,plz,preis_pro_qm,bezirk,deviation_from_plz_avg
 4995000.0,268.24,4,81545,18621,"['Obergiesing-Fasangarten', 'Untergiesing-Harlaching']",7355
 251510.0,20.12,1,80939,12500,"['Milbertshofen-Am Hart', 'Feldmoching-Hasenbergl']",3383
 1990000.0,158.7,4,81477,12539,['Thalkirchen-Obersendling-Forstenried-Fürstenried-Solln'],4459
-998500.0,80.27,90,81247,12439,['Pasing-Obermenzing'],3855
 849000.0,93.0,4,80999,9129,['Allach-Untermenzing'],468
 1350000.0,80.0,4,80801,16875,['Schwabing-West'],2361
 1395000.0,150.0,4,80686,9300,['Laim'],1175
@@ -2224,7 +2223,6 @@ preis,flaeche,zimmer,plz,preis_pro_qm,bezirk,deviation_from_plz_avg
 195000.0,63.92,2,81927,3050,['Bogenhausen'],-5394
 195000.0,57.71,2,81669,3378,['Au-Haidhausen'],-3929
 190000.0,50.0,2,81539,3800,['Obergiesing-Fasangarten'],-4401
-2490000.0,1.15,48,81671,2165217,['Berg am Laim'],1990787
 899000.0,78.0,2,80801,11525,['Schwabing-West'],-2988
 595000.0,66.0,2,81377,9015,['Hadern'],914
 949000.0,113.0,4,81377,8398,['Hadern'],297
