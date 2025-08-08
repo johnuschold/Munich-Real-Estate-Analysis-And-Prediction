@@ -10,6 +10,7 @@ import time
 import overpy
 from geopy.distance import geodesic
 from geopy.geocoders import Nominatim
+import unicodedata
 
 # --- Major POIs ---
 MAJOR_PARKS = [
@@ -264,5 +265,22 @@ def find_nearest_distance(origin, places, fallback="3"):
     nearest = min(places, key=lambda p: geodesic(origin, p["coords"]).km)
     return f"{round(geodesic(origin, nearest['coords']).km, 2)}"
 
-
+def fully_clean_column_names(X):
+    X = X.copy()
+    X.columns = [
+        unicodedata.normalize("NFKD", str(col))
+        .encode("ascii", "ignore")
+        .decode("utf-8")
+        .replace(" ", "_")
+        .replace("[", "")
+        .replace("]", "")
+        .replace("{", "")
+        .replace("}", "")
+        .replace("'", "")
+        .replace('"', "")
+        .replace(":", "")
+        .replace(",", "")
+        for col in X.columns
+    ]
+    return X
 
