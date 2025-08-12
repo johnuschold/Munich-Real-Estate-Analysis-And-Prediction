@@ -1,4 +1,4 @@
-# prediction_app.py
+# macro_app.py
 # Streamlit app for stacked-ensemble price prediction
 # Requires:
 #   pip install streamlit scikit-learn pandas numpy joblib
@@ -10,12 +10,12 @@ import pandas as pd
 import streamlit as st
 import joblib
 
-ARTIFACT_DIR = "."
-TRAINED_MODELS_PATH = os.path.join(ARTIFACT_DIR, "trained_models.pkl")
-META_MODEL_PATH = os.path.join(ARTIFACT_DIR, "meta_model.pkl")
-META_INFO_PATH = os.path.join(ARTIFACT_DIR, "model_names.json")
+ARTIFACT_DIR = ".."
+TRAINED_MODELS_PATH = os.path.join(ARTIFACT_DIR, "models/trained_models.pkl")
+META_MODEL_PATH = os.path.join(ARTIFACT_DIR, "models/meta_model.pkl")
+META_INFO_PATH = os.path.join(ARTIFACT_DIR, "models/model_names.json")
 
-st.set_page_config(page_title="Price Predictor", page_icon="🏠", layout="centered")
+st.set_page_config(page_title="Price per qm Predictor", page_icon="🏠", layout="centered")
 
 # ------------------------- Utilities -------------------------
 
@@ -106,7 +106,7 @@ flaeche = st.number_input("Fläche (m²)", min_value=5.0, max_value=1000.0, valu
 
 # Basic validation
 valid_plz = plz.strip() != ""
-if st.button("Predict price", type="primary", disabled=not valid_plz):
+if st.button("Predict price per qm", type="primary", disabled=not valid_plz):
     try:
         if not valid_plz:
             st.warning("Please provide a PLZ.")

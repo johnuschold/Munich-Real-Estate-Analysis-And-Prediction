@@ -1,0 +1,22 @@
+{
+  "amenity": {
+    "intercept": 12664.543913663892,
+    "coef": {
+      "nearest_supermarket_dist": 2215.886616406282,
+      "nearest_kita_dist": 63.89653282884086,
+      "nearest_school_dist": 24.295773990808524,
+      "nearest_minor_station_dist": -1055.3743277185188,
+      "nearest_major_station_dist": 234.60672271064976,
+      "nearest_minor_park_dist": -363.06507866055904,
+      "nearest_major_park_dist": 365.6179547917564,
+      "nearest_major_university_dist": -908.6335842406949
+    }
+  },
+  "transport": {
+    "intercept": 10484.4645020999,
+    "coef": {
+      "nearest_minor_station_dist": -861.240885186773,
+      "nearest_major_station_dist": -436.2194560951225
+    }
+  }
+}

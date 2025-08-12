@@ -1,0 +1,49 @@
+{
+  "created_at": "2025-08-11T22:01:50.212612Z",
+  "sklearn_version": "1.7.1",
+  "target_col": "preis_pro_qm",
+  "macro_key": "xgb",
+  "micro_key": "cat",
+  "used_oof_for_residuals": false,
+  "macro_features": [
+    "zimmer",
+    "flaeche",
+    "plz"
+  ],
+  "micro_features": [
+    "flaeche",
+    "zimmer",
+    "longitude",
+    "latitude",
+    "amenity_score",
+    "transport_score",
+    "nearest_supermarket_dist",
+    "nearest_kita_dist",
+    "nearest_school_dist",
+    "nearest_minor_station_dist",
+    "nearest_major_station_dist",
+    "nearest_minor_park_dist",
+    "nearest_major_park_dist",
+    "nearest_major_university_dist",
+    "nearest_city_centre_dist"
+  ],
+  "test_size": 0.2,
+  "random_state": 42,
+  "optuna_used": true,
+  "optuna_trials": 0,
+  "micro_best_params": {
+    "depth": 8,
+    "learning_rate": 0.05,
+    "n_estimators": 1200,
+    "loss_function": "MAE",
+    "random_state": 42,
+    "verbose": 0
+  },
+  "metrics": {
+    "tuned_val_mae": 1816.4099878470772,
+    "macro_test_mae": 1883.4693603515625,
+    "micro_test_mae": 1909.0478778301635,
+    "micro_test_r2": -0.10752647904384927,
+    "final_test_mae": 1909.0478778301638
+  }
+}
